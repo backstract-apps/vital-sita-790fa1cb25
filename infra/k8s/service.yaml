@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vital-sita-790fa1cb25-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: vital-sita-790fa1cb25
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
